@@ -1,0 +1,18 @@
+spring.application.name: springboot-kafka
+spring.kafka:
+  bootstrap-servers: localhost:9092
+  consumer:
+      bootstrap-servers: localhost:9092
+      group-id: myGroup
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      groupId: myGroup
+      topic: kafka-test
+  producer:
+      bootstrap-servers: localhost:9092
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      topic: kafka-test
+  admin:
+    client-id: springboot-kafka-admin
